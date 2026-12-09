@@ -27,7 +27,9 @@ make FCITX_PREFIX=/path/to/fcitx/files
 make install
 ```
 
-필요하면 먼저 빌드한 뒤 Fcitx Flatpak 전용 데이터 폴더에 라이브러리와 애드온 설정을 설치합니다. 설치 경로는 이 PC의 `/home/goyusia/.var/app/org.fcitx.Fcitx5/data`로 고정되어 있습니다. 다른 계정에서 사용하려면 Makefile의 `FCITX_DATA_HOME`과 `keypass.conf`의 `Library` 경로를 함께 수정해야 합니다.
+필요하면 먼저 빌드한 뒤 현재 사용자의 Fcitx Flatpak 데이터 폴더(`$HOME/.var/app/org.fcitx.Fcitx5/data`)에 라이브러리와 애드온 설정을 설치합니다. 설치할 때 `keypass.conf.in`에 실제 홈 경로를 채웁니다.
+
+설정 파일만 생성하려면 `make config`를 실행하세요. 결과는 `build/keypass.conf`에 생성됩니다.
 
 설치 또는 제거 후 Fcitx를 다시 시작합니다.
 

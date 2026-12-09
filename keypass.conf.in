@@ -1,7 +1,7 @@
 [Addon]
 Name=English switch and key passthrough
 Type=SharedLibrary
-Library=/home/goyusia/.var/app/org.fcitx.Fcitx5/data/keypass/libkeypass
+Library=@LIBRARY@
 Category=Module
 Version=1.0
 OnDemand=False
